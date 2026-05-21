@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm João Gabriel! 👋
 
-<!--
-**gabrielpsn/gabrielpsn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+With over 9 years of experience in the software industry, I am a Full Stack Developer specializing in building scalable enterprise solutions and modernizing legacy applications.
 
-Here are some ideas to get you started:
+### 🚀 What I Do:
+- **Backend Architecture:** Expert in PHP 8.2+ (Laravel 10/11) and Node.js.
+- **Frontend Engineering:** Specialized in Vue.js (2 & 3), Quasar Framework, and modern state management (Pinia/Vuex).
+- **Modernization:** Heavy experience migrating complex legacy systems (Delphi) to modern SaaS and PWA platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools:
+- **Languages & Frameworks:** PHP, Laravel, JavaScript (ES6+), Vue.js, Quasar, Node.js, Loopback.
+- **Databases:** SQL Server, MySQL.
+- **DevOps & Utilities:** Docker, Nginx, Linux (Ubuntu), Git, Jira.
+
+---
+
+### 📬 Connect with me:
+- **LinkedIn:** [Your LinkedIn Link Here]
+- **Email:** gabrielpsn@gmail.com
