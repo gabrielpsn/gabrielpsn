@@ -9,11 +9,11 @@ With over 9 years of experience in the software industry, I am a Full Stack Deve
 
 ### 🛠️ Tech Stack & Tools:
 - **Languages & Frameworks:** PHP, Laravel, JavaScript (ES6+), Vue.js, Quasar, Node.js, Loopback.
-- **Databases:** SQL Server, MySQL.
+- **Databases:** SQL Server, MySQL couchdb.
 - **DevOps & Utilities:** Docker, Nginx, Linux (Ubuntu), Git, Jira.
 
 ---
 
 ### 📬 Connect with me:
-- **LinkedIn:** [Your LinkedIn Link Here]
+- **LinkedIn:** https://www.linkedin.com/in/joao-gabriel-913a8773/
 - **Email:** gabrielpsn@gmail.com
